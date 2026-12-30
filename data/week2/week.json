@@ -1,0 +1,708 @@
+{
+  "schema_version": 6,
+  "week_name": "week2",
+  "source_csv_name": "raw.csv",
+  "created_at": "2026-06-22T05:47:23",
+  "updated_at": "2026-06-26T15:50:16",
+  "pricing_rules": {
+    "unit_price": 13.99,
+    "student_discount": 0.9,
+    "delivery_fee": "administrator_entered_once_per_client_applied_to_all_orders"
+  },
+  "clients": [
+    {
+      "client_id": "1dc2e31fd54042559cce1fd7a8c63239",
+      "name": "AmberD16",
+      "address": "8 the esplanade",
+      "orders": [
+        {
+          "order_id": "347c7d8b7f654ed897e99a7f2f70bdd8",
+          "staple": "白米饭",
+          "day": "周六",
+          "submission_sequence": 1,
+          "remarks": "我住湖边，离学校边有点距离，我可以自取",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "8d520362e41a499e8f3c00f7a54b5e85",
+          "staple": "杂粮饭",
+          "day": "周一",
+          "submission_sequence": 1,
+          "remarks": "我住湖边，离学校边有点距离，我可以自取",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "6f234ddda32c4299b7cd82b6b69417ec",
+          "staple": "杂粮饭",
+          "day": "周二",
+          "submission_sequence": 1,
+          "remarks": "我住湖边，离学校边有点距离，我可以自取",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        }
+      ],
+      "identity": "普通身份",
+      "payment_method": "B.一次性支付整周的费用",
+      "delivery_fee": 0.0,
+      "amount_due": 41.97,
+      "amount_paid": 41.97,
+      "payment_records": [
+        {
+          "payment_id": "756625d374364aa7a8a5a51e28e1a663",
+          "amount": 41.97,
+          "recorded_at": "2026-06-22T05:48:57",
+          "note": ""
+        }
+      ],
+      "discount": 1.0
+    },
+    {
+      "client_id": "eb8cb336f69f4e128d187a7bb7370f56",
+      "name": "Doris",
+      "address": "LPH06，252 church st",
+      "orders": [
+        {
+          "order_id": "aba35e074e124c4ab26c17b84c136b01",
+          "staple": "白米饭",
+          "day": "周日",
+          "submission_sequence": 4,
+          "remarks": "红烧肉少一点肥",
+          "delivery_fee": 3.0,
+          "is_paid": true,
+          "price": 16.99
+        },
+        {
+          "order_id": "f2a71a45428e467db0cf46068db57e08",
+          "staple": "杂粮饭",
+          "day": "周一",
+          "submission_sequence": 4,
+          "remarks": "红烧肉少一点肥",
+          "delivery_fee": 3.0,
+          "is_paid": true,
+          "price": 16.99
+        },
+        {
+          "order_id": "4c7aa266286a47fda9caefea33e844c3",
+          "staple": "白米饭",
+          "day": "周二",
+          "submission_sequence": 4,
+          "remarks": "红烧肉少一点肥",
+          "delivery_fee": 3.0,
+          "is_paid": true,
+          "price": 16.99
+        },
+        {
+          "order_id": "164720119bdd4b11805c4db45a91535e",
+          "staple": "白米饭",
+          "day": "周四",
+          "submission_sequence": 4,
+          "remarks": "红烧肉少一点肥",
+          "delivery_fee": 3.0,
+          "is_paid": true,
+          "price": 16.99
+        }
+      ],
+      "identity": "普通身份",
+      "payment_method": "B.一次性支付整周的费用",
+      "delivery_fee": 3.0,
+      "amount_due": 67.96,
+      "amount_paid": 67.96,
+      "payment_records": [
+        {
+          "payment_id": "74c7c6b79a35479ca55eef74c609cd41",
+          "amount": 50.97,
+          "recorded_at": "2026-06-22T05:50:07",
+          "note": ""
+        },
+        {
+          "payment_id": "b42f6a8ae0034349bd08ed0422619e88",
+          "amount": 16.99,
+          "recorded_at": "2026-06-23T16:06:17",
+          "note": ""
+        }
+      ],
+      "discount": 1.0
+    },
+    {
+      "client_id": "49ea44caacca4095a986dd6b94c6fe4a",
+      "name": "Jessicaaa🌸",
+      "address": "1080 Bay Street",
+      "orders": [
+        {
+          "order_id": "068a74940aa449dfadb30b157ef29ae3",
+          "staple": "杂粮饭",
+          "day": "周一",
+          "submission_sequence": 9,
+          "remarks": "",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 12.59
+        },
+        {
+          "order_id": "e2939448806c43cb84f544154422ffed",
+          "staple": "白米饭",
+          "day": "周二",
+          "submission_sequence": 9,
+          "remarks": "",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 12.59
+        }
+      ],
+      "identity": "老客户、多大学生",
+      "payment_method": "B.一次性支付整周的费用",
+      "delivery_fee": 0.0,
+      "amount_due": 25.18,
+      "amount_paid": 25.2,
+      "payment_records": [
+        {
+          "payment_id": "e7d5693f6a6e44bfa85887a0aa26eb12",
+          "amount": 25.2,
+          "recorded_at": "2026-06-22T05:51:16",
+          "note": ""
+        }
+      ],
+      "discount": 0.9
+    },
+    {
+      "client_id": "37ae3950168542d8867434ead21b80c1",
+      "name": "Lavender",
+      "address": "1101 - 832 Bay St Toronto ON M5S 1Z6",
+      "orders": [
+        {
+          "order_id": "2fb4f65f4aa94cac9c0445e8befe1187",
+          "staple": "白米饭",
+          "day": "周六",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "686e6a09dd6642c087c7d50571164dc3",
+          "staple": "白米饭",
+          "day": "周六",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "40ca2457bed248b892c7c9be6dad4938",
+          "staple": "白米饭",
+          "day": "周日",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "a03879b1a8b54af482c56b2d48cb32a7",
+          "staple": "白米饭",
+          "day": "周日",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "8a62f5b9c24f4d3f92d7a46f637070d7",
+          "staple": "杂粮饭",
+          "day": "周一",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "b30699ea022e4ea28d32e244f46060d3",
+          "staple": "杂粮饭",
+          "day": "周一",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "011b3c7f06954c4181bdcf95d0253ced",
+          "staple": "杂粮饭",
+          "day": "周二",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "e7268bcd65cb4d32b89b231229d180a5",
+          "staple": "杂粮饭",
+          "day": "周二",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "00876c26085c4c7e889ff7378c55df89",
+          "staple": "杂粮饭",
+          "day": "周四",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "b9d336ad8bac4e379395c6e7e0b8311b",
+          "staple": "杂粮饭",
+          "day": "周四",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "5ce7d263d92a4882869beeeb583703b1",
+          "staple": "白米饭",
+          "day": "周五",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "c2635ec6ede9423f977c0ca76ca9fd0f",
+          "staple": "白米饭",
+          "day": "周五",
+          "submission_sequence": 2,
+          "remarks": "不要香菜，姜",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        }
+      ],
+      "identity": "老客户",
+      "payment_method": "B.一次性支付整周的费用",
+      "delivery_fee": 0.0,
+      "amount_due": 167.88,
+      "amount_paid": 173.88,
+      "payment_records": [
+        {
+          "payment_id": "f0f40912af5d433aa181f27c0d3209b6",
+          "amount": 173.88,
+          "recorded_at": "2026-06-22T05:49:05",
+          "note": ""
+        }
+      ],
+      "discount": 1.0
+    },
+    {
+      "client_id": "ff2f2232a2544e30b0d5197d59c22303",
+      "name": "Melody",
+      "address": "57 St Joseph St",
+      "orders": [
+        {
+          "order_id": "b76dc9d57bc64fdeb1b81e6b078f2e09",
+          "staple": "白米饭",
+          "day": "周五",
+          "submission_sequence": 13,
+          "remarks": "",
+          "delivery_fee": 1.0,
+          "is_paid": true,
+          "price": 14.99
+        }
+      ],
+      "identity": "普通身份",
+      "payment_method": "A",
+      "delivery_fee": 1.0,
+      "amount_due": 14.99,
+      "amount_paid": 14.99,
+      "payment_records": [
+        {
+          "payment_id": "5fbce2be6aea4aeeb01906a89b1082bf",
+          "amount": 14.99,
+          "recorded_at": "2026-06-24T22:36:45",
+          "note": ""
+        }
+      ],
+      "discount": 1.0
+    },
+    {
+      "client_id": "f52023fadd644e10a3117cd107c841c2",
+      "name": "Ruiii",
+      "address": "297 college street lobby",
+      "orders": [
+        {
+          "order_id": "20381e5d66cf47f0a229f6a4b8e74b43",
+          "staple": "白米饭",
+          "day": "周一",
+          "submission_sequence": 8,
+          "remarks": "5:20 之后送吧，我下班到家\n无",
+          "delivery_fee": 1.0,
+          "is_paid": true,
+          "price": 14.99
+        },
+        {
+          "order_id": "671b8a3dbf874801bea12d3591751144",
+          "staple": "白米饭",
+          "day": "周二",
+          "submission_sequence": 8,
+          "remarks": "5:20 之后送吧，我下班到家\n无",
+          "delivery_fee": 1.0,
+          "is_paid": true,
+          "price": 14.99
+        },
+        {
+          "order_id": "fb6f1f1fb7f64f0b9957584fc0a54e1f",
+          "staple": "白米饭",
+          "day": "周四",
+          "submission_sequence": 8,
+          "remarks": "5:20 之后送吧，我下班到家\n无",
+          "delivery_fee": 1.0,
+          "is_paid": true,
+          "price": 14.99
+        }
+      ],
+      "identity": "普通身份",
+      "payment_method": "B.一次性支付整周的费用",
+      "delivery_fee": 1.0,
+      "amount_due": 44.97,
+      "amount_paid": 59.96,
+      "payment_records": [
+        {
+          "payment_id": "8f2e52665921483e9dbdd948b1fd5dfd",
+          "amount": 59.96,
+          "recorded_at": "2026-06-22T05:50:56",
+          "note": ""
+        }
+      ],
+      "discount": 1.0
+    },
+    {
+      "client_id": "1aee9e6f08d047418e49a6530c20e4e2",
+      "name": "yannan",
+      "address": "Unit 704-736 Spadina Ave， Toronto ON M5S2J6. (Buzz code 1115)",
+      "orders": [
+        {
+          "order_id": "cea2b338a123489a84861409868dd8ae",
+          "staple": "杂粮饭",
+          "day": "周二",
+          "submission_sequence": 5,
+          "remarks": "",
+          "delivery_fee": 2.0,
+          "is_paid": true,
+          "price": 15.99
+        },
+        {
+          "order_id": "016f36e8c0a64a52a8362e7adbe0956a",
+          "staple": "杂粮饭",
+          "day": "周二",
+          "submission_sequence": 5,
+          "remarks": "",
+          "delivery_fee": 2.0,
+          "is_paid": true,
+          "price": 15.99
+        }
+      ],
+      "identity": "普通身份",
+      "payment_method": "A.每次配送当天的前一天支付一天的费用",
+      "delivery_fee": 2.0,
+      "amount_due": 31.98,
+      "amount_paid": 31.98,
+      "payment_records": [
+        {
+          "payment_id": "d8aa404f91554b5992f39f3cd0f393c2",
+          "amount": 31.98,
+          "recorded_at": "2026-06-22T05:50:25",
+          "note": ""
+        }
+      ],
+      "discount": 1.0
+    },
+    {
+      "client_id": "22b3e2e4e5fc4ad9a6753fdf43a8b304",
+      "name": "我是幼儿园园花",
+      "address": "8 Cumberland St， Toronto， ON M4W 0B6\n送到大厅门口外卖桌就好！谢谢！！！",
+      "orders": [
+        {
+          "order_id": "b4f9040c4cc84c53b1e6af42a21de01f",
+          "staple": "杂粮饭",
+          "day": "周一",
+          "submission_sequence": 11,
+          "remarks": "",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "00003313d9594ebba045848a06ed0950",
+          "staple": "杂粮饭",
+          "day": "周一",
+          "submission_sequence": 11,
+          "remarks": "",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        },
+        {
+          "order_id": "c3b04ef7b3d64b3080b029d00631687f",
+          "staple": "白米饭",
+          "day": "周五",
+          "submission_sequence": 11,
+          "remarks": "",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 13.99
+        }
+      ],
+      "identity": "老客户",
+      "payment_method": "B.一次性支付整周的费用",
+      "delivery_fee": 0.0,
+      "amount_due": 41.97,
+      "amount_paid": 41.97,
+      "payment_records": [
+        {
+          "payment_id": "f9384f97aacb466b8adb30975041bdea",
+          "amount": 41.97,
+          "recorded_at": "2026-06-23T16:05:04",
+          "note": ""
+        }
+      ],
+      "discount": 1.0
+    },
+    {
+      "client_id": "2e34d3b2554c4921b97f02e6edc7d08c",
+      "name": "盐酸勃朗特",
+      "address": "700 Spadina Ave (U of T学生，住学生宿舍）",
+      "orders": [
+        {
+          "order_id": "a8282abe587b4335b95864e636c36daa",
+          "staple": "杂粮饭",
+          "day": "周一",
+          "submission_sequence": 10,
+          "remarks": "我们大厅见",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 12.59
+        },
+        {
+          "order_id": "11d35bb2e39b41d78873d5346a5a3684",
+          "staple": "杂粮饭",
+          "day": "周二",
+          "submission_sequence": 10,
+          "remarks": "我们大厅见",
+          "delivery_fee": 0.0,
+          "is_paid": true,
+          "price": 12.59
+        }
+      ],
+      "identity": "老客户、多大学生",
+      "payment_method": "B.一次性支付整周的费用",
+      "delivery_fee": 0.0,
+      "amount_due": 25.18,
+      "amount_paid": 25.18,
+      "payment_records": [
+        {
+          "payment_id": "bde859c45e4340e4a7b0034c3af6e417",
+          "amount": 25.18,
+          "recorded_at": "2026-06-22T05:52:14",
+          "note": ""
+        }
+      ],
+      "discount": 0.9
+    },
+    {
+      "client_id": "434406d2771c43d7b07af791391b07d9",
+      "name": "福宝宝宝",
+      "address": "14 York Street",
+      "orders": [
+        {
+          "order_id": "ea5f748293e840408bf33bfdd4d46dd9",
+          "staple": "杂粮饭",
+          "day": "周二",
+          "submission_sequence": 7,
+          "remarks": "",
+          "delivery_fee": 1.0,
+          "is_paid": false,
+          "price": 14.99
+        },
+        {
+          "order_id": "5118242bef5e473c92f4e5e8068e0ae6",
+          "staple": "白米饭",
+          "day": "周五",
+          "submission_sequence": 7,
+          "remarks": "",
+          "delivery_fee": 1.0,
+          "is_paid": false,
+          "price": 14.99
+        }
+      ],
+      "identity": "普通身份",
+      "payment_method": "A.每次配送当天的前一天支付一天的费用",
+      "delivery_fee": 1.0,
+      "amount_due": 29.98,
+      "amount_paid": 14.99,
+      "payment_records": [
+        {
+          "payment_id": "58bb9b71f88440fd8d47a91ac92507f0",
+          "amount": 14.99,
+          "recorded_at": "2026-06-22T05:50:47",
+          "note": ""
+        }
+      ],
+      "discount": 1.0
+    },
+    {
+      "client_id": "1d554ad02b5641599d70855986fedf55",
+      "name": "空白",
+      "address": "1 King W St， 2702",
+      "orders": [
+        {
+          "order_id": "ecb886cb8dd043f29b6dc824777f3ae2",
+          "staple": "白米饭",
+          "day": "周六",
+          "submission_sequence": 3,
+          "remarks": "放在门口无需联系\n要餐具",
+          "delivery_fee": 1.5,
+          "is_paid": true,
+          "price": 15.49
+        },
+        {
+          "order_id": "03c05105182d45a8b87740e95e64f0da",
+          "staple": "白米饭",
+          "day": "周日",
+          "submission_sequence": 3,
+          "remarks": "放在门口无需联系\n要餐具",
+          "delivery_fee": 1.5,
+          "is_paid": true,
+          "price": 15.49
+        },
+        {
+          "order_id": "25fe0fac673a4409b727de12a5cac643",
+          "staple": "杂粮饭",
+          "day": "周二",
+          "submission_sequence": 3,
+          "remarks": "放在门口无需联系\n要餐具",
+          "delivery_fee": 1.5,
+          "is_paid": true,
+          "price": 15.49
+        },
+        {
+          "order_id": "511fea1bb0fd4961a71efb6b40ca6ab5",
+          "staple": "杂粮饭",
+          "day": "周四",
+          "submission_sequence": 3,
+          "remarks": "放在门口无需联系\n要餐具",
+          "delivery_fee": 1.5,
+          "is_paid": true,
+          "price": 15.49
+        },
+        {
+          "order_id": "98de1466ec7c4126a59bcf5f6fcb12de",
+          "staple": "白米饭",
+          "day": "周五",
+          "submission_sequence": 3,
+          "remarks": "放在门口无需联系\n要餐具",
+          "delivery_fee": 1.5,
+          "is_paid": true,
+          "price": 15.49
+        }
+      ],
+      "identity": "普通身份",
+      "payment_method": "A.每次配送当天的前一天支付一天的费用",
+      "delivery_fee": 1.5,
+      "amount_due": 77.45,
+      "amount_paid": 77.45,
+      "payment_records": [
+        {
+          "payment_id": "5add0ea43053455e9a1722d849d0fa0a",
+          "amount": 46.45,
+          "recorded_at": "2026-06-24T22:03:47",
+          "note": ""
+        },
+        {
+          "payment_id": "cc83463c6e25462091ff7b492853d521",
+          "amount": 15.5,
+          "recorded_at": "2026-06-22T05:49:36",
+          "note": ""
+        },
+        {
+          "payment_id": "f97abe07b08a41339e9d81d230234f30",
+          "amount": 15.5,
+          "recorded_at": "2026-06-22T05:49:34",
+          "note": ""
+        }
+      ],
+      "discount": 1.0
+    },
+    {
+      "client_id": "98690c3a79cc4cc38f7a09eeec227e6d",
+      "name": "菲",
+      "address": "280 Simcoe street 1008A \n放前台就行 然后微信我",
+      "orders": [
+        {
+          "order_id": "c1c758b724a241e1aa7ddb2b87ac4af3",
+          "staple": "杂粮饭",
+          "day": "周四",
+          "submission_sequence": 12,
+          "remarks": "不用餐具",
+          "delivery_fee": 1.5,
+          "is_paid": false,
+          "price": 15.49
+        },
+        {
+          "order_id": "d05c732b460a4b2680efc22949b93045",
+          "staple": "杂粮饭",
+          "day": "周四",
+          "submission_sequence": 12,
+          "remarks": "不用餐具",
+          "delivery_fee": 1.5,
+          "is_paid": false,
+          "price": 15.49
+        }
+      ],
+      "identity": "普通身份",
+      "payment_method": "A.每次配送当天的前一天支付一天的费用",
+      "delivery_fee": 1.5,
+      "amount_due": 30.98,
+      "amount_paid": 29.48,
+      "payment_records": [
+        {
+          "payment_id": "e0f8764e8c024962aff3235123c748c2",
+          "amount": 29.48,
+          "recorded_at": "2026-06-24T22:05:33",
+          "note": ""
+        }
+      ],
+      "discount": 1.0
+    }
+  ],
+  "cost_records": [
+    {
+      "cost_id": "ed6441cc00864ea7b00b0424b1245d73",
+      "amount": 68.0,
+      "recorded_at": "2026-06-22T05:52:52",
+      "note": "online"
+    },
+    {
+      "cost_id": "dedae0c2ca5d42a7b5334d857461be32",
+      "amount": 240.0,
+      "recorded_at": "2026-06-22T05:53:01",
+      "note": "walmart"
+    }
+  ]
+}
